@@ -1,0 +1,11 @@
+node_modules/
+build/
+.docusaurus/
+*.log
+*.jsonl
+*.bak
+*.excalidraw
+*.token.dpapi
+.env
+.env.*
+raw-exports/
