@@ -1,0 +1,4 @@
+:root { --ifm-color-primary: #166e65; }
+[data-theme='dark'] { --ifm-color-primary: #6fe0cc; }
+.theme-doc-markdown table { display: block; overflow-x: auto; }
+:focus-visible { outline: 3px solid #e08a3c; outline-offset: 2px; }

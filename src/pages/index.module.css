@@ -1,0 +1,7 @@
+.hero { padding: 4rem 0; background: #12283b; color: #fff; }
+.hero h1 { max-width: 22ch; font-size: clamp(2rem, 5vw, 3.4rem); }
+.hero p { max-width: 46rem; font-size: 1.15rem; }
+.actions { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 1.5rem; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1.25rem; margin: 2.5rem 0; }
+.cards article { border: 1px solid var(--ifm-color-emphasis-300); border-radius: 8px; padding: 1.25rem; }
+.diagram { display: block; width: 100%; height: auto; margin: 0 auto 3rem; }
